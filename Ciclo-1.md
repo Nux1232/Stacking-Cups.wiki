@@ -12,19 +12,21 @@ Para definir la clase _Tower_ y cumpla con los requisitos necesarios de acuerdo 
 
 4. El usuario podrá decidir qué item usar (taza o tapa) en la torre, para ello, deberá indicar el item y el número que este item tenga (si o si, esto lo debe saber el usuario). Ejemplo: se puede tener la taza 1 y tapa 1 (no se puede repetir a menos que se elimine de la torre). Se creó un atributo llamado _item_ donde es una ArrayList que contiene el item y número que es.
 
-<img width="300" height="469" alt="image" src="https://github.com/user-attachments/assets/f17f5a30-19d7-4a95-971f-cdaa46635f03" />
+5. Finalmente, el usuario podrá comprobar si la última acción se pudo realizar. De modo que se crea un atributo booleano con el nombre lastOperationOk retornando True confirmando que se pudo realizar o False si la última acción no se pudo realizar.
+
+<img width="283" height="465" alt="image" src="https://github.com/user-attachments/assets/6d5d23ac-2d6b-4078-8723-d1585f7ff2ea" />
 
 ## _**Mini-ciclo 2 - Definición de clases adicionales para el desarrollo del proyecto**_
 
 Para que la clase Tower no tenga demasiada responsabilidad, se crean dos clases para que hagan la lógica interna de tazas y tapas en la torre:
 
-1. _Cup:_ la clase Cup tiene como función crear una taza, esta tiene atributos como altura, anchura, identificador, color, si está tapada, posición y si se puede visualizar. Estos atributos fueron escogidos con el fin de determinar varias condiciones de los requisitos de diseño y usabilidad.
+1. _Cup:_ la clase Cup tiene como función crear una taza, esta tiene atributos como size y isVisible. Estos atributos fueron escogidos con el fin de determinar varias condiciones de los requisitos de diseño y usabilidad.
 
-<img width="347" height="348" alt="image" src="https://github.com/user-attachments/assets/aeced76c-d2ef-4853-8460-2fb6fe8096e6" />
+<img width="354" height="172" alt="image" src="https://github.com/user-attachments/assets/b032fd14-ee08-4d88-9661-7daea5fd15bc" />
 
-2. _Lid:_ la clase Lid permite crear una tapa de modo que no exceda el límite que este debe tener (**1 cm**), además de tener atributos como anchura, identificador, color, posición y si se puede visualizar.
+2. _Lid:_ la clase Lid permite crear una tapa de modo que no exceda el límite que este debe tener (**1 cm**), además de tener atributos como size y view.
 
-<img width="342" height="337" alt="image" src="https://github.com/user-attachments/assets/3a04fd33-a5e4-434f-b865-ae35eccbc5f7" />
+<img width="351" height="159" alt="image" src="https://github.com/user-attachments/assets/0eac614e-fe8a-485e-b25c-900610c4590d" />
 
 Se debe tener en cuenta que el identificador significa el número que es la tapa o taza, de manera obligatoria, estas deben ser iguales o se le mostrará al usuario un mensaje de error. Por consiguiente, estas clases pueden moverse, cambiar de tamaño y cambiar de color; para aclarar, la taza y tapa deben de ser del mismo color o de lo contrario, como se dijo anteriormente, se mostrará un mensaje de error.
 
@@ -62,9 +64,9 @@ _**3. ¿Cuál fue el tiempo total invertido por cada uno de ustedes? (Horas/Homb
 
 El tiempo total invertido por cada uno fue de:
 
-* **Juan Pablo Cuervo Contreras:** 68 horas.
+* **Juan Pablo Cuervo Contreras:** 72 horas.
 
-* **David Felipe Ortiz Salcedo:** 68 horas.
+* **David Felipe Ortiz Salcedo:** 72 horas.
 
 _**4. ¿Cuál consideran fue el mayor logro? ¿Por qué?**_
 
